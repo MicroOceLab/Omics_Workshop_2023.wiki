@@ -5,6 +5,7 @@
   * Bash and command-line interface
   * Pre-processing of amplicon sequence data using QIIME2
   * Data exploration and analyses of processed amplicon sequence data
+<br>
 
 ## What do you need beforehand?
 * A Linux-based operating system. Instructions will be sent to the participants on how to set up a virtual machine (VM).
