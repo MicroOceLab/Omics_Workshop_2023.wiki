@@ -1,4 +1,4 @@
-# Mol-Omics Workshop - WPU, Nov 2022
+# HABs Watch Omics Workshop - 2023
 ## What is this wiki page about?
 * This will serve as the primary resource for some of the sessions of this workshop.
 * The workshop will consist of 10 sessions mainly tackling the following topics:
